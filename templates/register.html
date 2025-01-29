@@ -1,0 +1,27 @@
+{% extends "layout.html" %}
+
+{% block title %}
+    Register
+{% endblock %}
+
+{% block main %}
+    <form action = "/register" method = "post">
+        <div class = "mb-3">
+            <input autocomplete = "off" autofocus class = "form-control mx-auto w-auto" name = "username" placeholder="Create Username" type = "text">
+        </div>
+        <div class = "mb-3">
+            <input class = "form-control mx-auto w-auto" name = "password" placeholder="Create Password" type = "text">
+        </div>
+        <div class = "mb-3">
+            <input class = "form-control mx-auto w-auto" name = "confirmation" placeholder="Confirm Password" type = "text">
+        </div>
+        <div  class = "mb-3" >
+            <input class = "form-control mx-auto w-auto" name = "city1" placeholder="Your most favorite city or town" type = "text">
+        </div>
+        <div  class = "mb-3" >
+            <input class = "form-control mx-auto w-auto" name = "city2" placeholder="Your second favorite city or town" type = "text">
+        </div>
+
+            <button class = "btn btn-outline-primary" type = "submit">Register</button>
+    </form>
+{% endblock %}

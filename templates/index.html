@@ -1,0 +1,54 @@
+{% extends "layout.html" %}
+
+{% block title %}
+
+    Home
+
+{% endblock %}
+
+{% block main %}
+
+<div id = "city1">
+    {% for stock in users %}
+    <h2> {{stock.city1}}</h2>
+    {% endfor %}
+    <h3>{{city1Temp}}°C</h3>
+    <p> {{city1Description}}</p>
+    <div>
+        <a href = "{{ url_for('favorite') }}">
+            <button  class="btn btn-outline-primary" class="btn1" type = "submit">Change Most favorite City or Town </button>
+        </a>
+    </div>
+</div>
+<div  id = "city2">
+    {% for stock in users %}
+    <h2> {{stock.city2}}</h2>
+    {% endfor %}
+    <h3>{{city2Temp}}°C </h3>
+    <p> {{city2Description}}</p>
+    <div>
+        <a href = "{{ url_for('second_favorite') }}">
+            <button  class="btn btn-outline-primary" class="btn2" type = "submit">Change Second favorite City or Town</button>
+        </a>
+    </div>
+</div>
+
+<div  id = "delta">
+
+    {% if city1Temp > city2Temp %}
+
+    <h3>Today {{cityOne}} is {{delta}}°C warmer.</h3>
+
+    {% elif city2Temp > city1Temp %}
+
+    <h3>Today {{cityOne}} is {{delta}}°C cooler.</h3>
+
+    {% elif city2Temp == city1Temp %}
+
+    <h3>Today {{cityOne}} and {{cityTwo}} shares the same temperature.</h3>
+
+    {% endif %}
+</div>
+
+
+{% endblock %}

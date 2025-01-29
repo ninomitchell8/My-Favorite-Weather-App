@@ -1,0 +1,85 @@
+/* Size for brand */
+nav .navbar-brand
+{
+    font-size: xx-large;
+    color: #A93199
+
+}
+
+body
+{
+    background-color: #000000;
+
+}
+
+#city1
+{
+    color : #27AA80;
+    padding : 20px;
+
+}
+
+#city2
+{
+    color : #32FF6A;
+    padding: 20px;
+}
+
+#delta
+{
+    color : #A8FF3E;
+    padding: 20px;
+
+}
+
+footer
+{
+    color : #F4FF61;
+    background-color : #000000
+}
+
+.navbar
+{
+    background-color : #F4FF61;
+}
+
+.btn-outline-primary
+{
+border-color :  #F4FF61;
+color :  #F4FF61;
+}
+
+.btn-outline-primary:hover {
+
+    border-color :  #F4FF61;
+    color :  #000000;
+    background-color : #F4FF61;
+}
+
+.form-control
+{
+    color : #F4FF61;
+    background-color : #000000;
+    border-color : #F4FF61;
+    width :auto;
+    min-width : 300px;
+    max-width : 100%
+    text-align: center;
+}
+
+.form-control:focus
+{
+    background-color : #000000;
+    color :  #F4FF61;
+
+}
+
+.form-control::placeholder
+{
+    color: #F4FF61;
+}
+
+
+
+
+

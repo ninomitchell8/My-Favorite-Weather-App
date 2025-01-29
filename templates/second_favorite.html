@@ -1,0 +1,16 @@
+{% extends "layout.html" %}
+
+{% block title %}
+    Second Favorite
+{% endblock %}
+
+{% block main %}
+    <form action = "/second_favorite" method = "post">
+
+        <div  class = "mb-3" >
+            <input class = "form-control mx-auto w-auto" name = "city2" placeholder="Change your second most favorite city/town" type = "text">
+        </div>
+
+        <button class = "btn btn-outline-primary" type = "submit">Change</button>
+    </form>
+{% endblock %}
